@@ -19,6 +19,7 @@
 | [0009-palindrome-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0009-palindrome-number) |
 | [0204-count-primes](https://github.com/1prasadjr/LCprasadjr/tree/master/0204-count-primes) |
 | [0507-perfect-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0507-perfect-number) |
+| [0509-fibonacci-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0509-fibonacci-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -47,4 +48,16 @@
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/1prasadjr/LCprasadjr/tree/master/0204-count-primes) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0509-fibonacci-number) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
