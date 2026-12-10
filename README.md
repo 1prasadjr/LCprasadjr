@@ -7,6 +7,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/1prasadjr/LCprasadjr/tree/master/0001-two-sum) |
 | [0204-count-primes](https://github.com/1prasadjr/LCprasadjr/tree/master/0204-count-primes) |
+| [0485-max-consecutive-ones](https://github.com/1prasadjr/LCprasadjr/tree/master/0485-max-consecutive-ones) |
 ## Hash Table
 |  |
 | ------- |
