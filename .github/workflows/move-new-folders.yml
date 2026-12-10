@@ -1,0 +1,92 @@
+name: Move new folders to Submissions
+
+on:
+  push:
+    branches:
+      - "**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  move-folders:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Move new root folders
+        id: move
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BEFORE_SHA: ${{ github.event.before }}
+          AFTER_SHA: ${{ github.sha }}
+        run: |
+          python3 - <<'PY'
+          import os
+          import subprocess
+          import sys
+
+          excluded = {".git", ".github", "Submissions"}
+
+          def root_folders():
+              return {
+                  entry.name
+                  for entry in os.scandir(".")
+                  if entry.is_dir(follow_symlinks=False)
+                  and entry.name not in excluded
+              }
+
+          def tree_folders(revision):
+              result = subprocess.run(
+                  ["git", "ls-tree", "-d", "-z", revision],
+                  check=True,
+                  stdout=subprocess.PIPE,
+              )
+              return {
+                  item.split(b"\t", 1)[1].decode("utf-8", errors="surrogateescape")
+                  for item in result.stdout.split(b"\0")
+                  if item
+              }
+
+          if os.environ["EVENT_NAME"] == "workflow_dispatch":
+              folders = root_folders()
+          else:
+              before = os.environ["BEFORE_SHA"]
+              after = os.environ["AFTER_SHA"]
+              if not before or set(before) == {"0"}:
+                  folders = root_folders()
+              else:
+                  folders = tree_folders(after) - tree_folders(before)
+                  folders -= excluded
+
+          os.makedirs("Submissions", exist_ok=True)
+          moved = []
+          for folder in sorted(folders):
+              target = os.path.join("Submissions", folder)
+              if os.path.exists(target):
+                  print(f"Cannot move {folder!r}: {target!r} already exists.", file=sys.stderr)
+                  sys.exit(1)
+              subprocess.run(["git", "mv", "--", folder, target], check=True)
+              moved.append(folder)
+
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              output.write(f"moved={str(bool(moved)).lower()}\n")
+
+          if moved:
+              print("Moved folders: " + ", ".join(moved))
+          else:
+              print("No new root folders to move.")
+          PY
+
+      - name: Commit and push folder moves
+        if: steps.move.outputs.moved == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Move new folders into Submissions"
+          git push origin "HEAD:${GITHUB_REF}"
