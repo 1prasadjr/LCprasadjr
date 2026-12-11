@@ -7,18 +7,21 @@
 | ------- |
 | [0001-two-sum](https://github.com/1prasadjr/LCprasadjr/tree/master/0001-two-sum) |
 | [0204-count-primes](https://github.com/1prasadjr/LCprasadjr/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/1prasadjr/LCprasadjr/tree/master/0485-max-consecutive-ones) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/1prasadjr/LCprasadjr/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/1prasadjr/LCprasadjr/tree/master/0001-two-sum) |
+| [0268-missing-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0268-missing-number) |
 ## Math
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/1prasadjr/LCprasadjr/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0009-palindrome-number) |
 | [0204-count-primes](https://github.com/1prasadjr/LCprasadjr/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0509-fibonacci-number) |
 ## Two Pointers
@@ -61,4 +64,16 @@
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0509-fibonacci-number) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0268-missing-number) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0268-missing-number) |
+## Sorting
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
