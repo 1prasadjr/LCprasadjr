@@ -7,6 +7,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/1prasadjr/LCprasadjr/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/1prasadjr/LCprasadjr/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0189-rotate-array](https://github.com/1prasadjr/LCprasadjr/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/1prasadjr/LCprasadjr/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0268-missing-number) |
 | [0485-max-consecutive-ones](https://github.com/1prasadjr/LCprasadjr/tree/master/0485-max-consecutive-ones) |
@@ -21,6 +22,7 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/1prasadjr/LCprasadjr/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0009-palindrome-number) |
+| [0189-rotate-array](https://github.com/1prasadjr/LCprasadjr/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/1prasadjr/LCprasadjr/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0507-perfect-number) |
@@ -30,6 +32,7 @@
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/1prasadjr/LCprasadjr/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0125-valid-palindrome](https://github.com/1prasadjr/LCprasadjr/tree/master/0125-valid-palindrome) |
+| [0189-rotate-array](https://github.com/1prasadjr/LCprasadjr/tree/master/0189-rotate-array) |
 ## String
 |  |
 | ------- |
