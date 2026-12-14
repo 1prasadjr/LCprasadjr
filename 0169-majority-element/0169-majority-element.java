@@ -1,3 +1,4 @@
+// Moore's Voting Algorithm (Optimal)
 class Solution {
     public int majorityElement(int[] nums) {
        int element = 0;
@@ -15,6 +16,9 @@ class Solution {
         return element;
     }
 }
+
+// Time Complexity => O(n)
+// Space Complexity => o(1)
 
 
 // Hashmap Better approach
