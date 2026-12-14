@@ -7,6 +7,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/1prasadjr/LCprasadjr/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/1prasadjr/LCprasadjr/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0169-majority-element](https://github.com/1prasadjr/LCprasadjr/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/1prasadjr/LCprasadjr/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/1prasadjr/LCprasadjr/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0268-missing-number) |
@@ -17,6 +18,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/1prasadjr/LCprasadjr/tree/master/0001-two-sum) |
+| [0169-majority-element](https://github.com/1prasadjr/LCprasadjr/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0268-missing-number) |
 ## Math
 |  |
@@ -82,5 +84,18 @@
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/1prasadjr/LCprasadjr/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0268-missing-number) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/1prasadjr/LCprasadjr/tree/master/0169-majority-element) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/1prasadjr/LCprasadjr/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/1prasadjr/LCprasadjr/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
