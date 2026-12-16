@@ -7,6 +7,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/1prasadjr/LCprasadjr/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/1prasadjr/LCprasadjr/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0054-spiral-matrix](https://github.com/1prasadjr/LCprasadjr/tree/master/0054-spiral-matrix) |
 | [0169-majority-element](https://github.com/1prasadjr/LCprasadjr/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/1prasadjr/LCprasadjr/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/1prasadjr/LCprasadjr/tree/master/0204-count-primes) |
@@ -103,5 +104,10 @@
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/1prasadjr/LCprasadjr/tree/master/0054-spiral-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/1prasadjr/LCprasadjr/tree/master/2149-rearrange-array-elements-by-sign) |
+## Matrix
+|  |
+| ------- |
+| [0054-spiral-matrix](https://github.com/1prasadjr/LCprasadjr/tree/master/0054-spiral-matrix) |
 <!---LeetCode Topics End-->
