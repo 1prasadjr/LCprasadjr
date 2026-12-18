@@ -25,6 +25,7 @@
 | [0001-two-sum](https://github.com/1prasadjr/LCprasadjr/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/1prasadjr/LCprasadjr/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0268-missing-number) |
+| [3941-password-strength](https://github.com/1prasadjr/LCprasadjr/tree/master/3941-password-strength) |
 ## Math
 |  |
 | ------- |
@@ -47,6 +48,7 @@
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/1prasadjr/LCprasadjr/tree/master/0125-valid-palindrome) |
+| [3941-password-strength](https://github.com/1prasadjr/LCprasadjr/tree/master/3941-password-strength) |
 ## Enumeration
 |  |
 | ------- |
