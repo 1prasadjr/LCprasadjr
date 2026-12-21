@@ -38,6 +38,7 @@
 | [0268-missing-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0268-missing-number) |
 | [0507-perfect-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0509-fibonacci-number) |
+| [3099-harshad-number](https://github.com/1prasadjr/LCprasadjr/tree/master/3099-harshad-number) |
 ## Two Pointers
 |  |
 | ------- |
