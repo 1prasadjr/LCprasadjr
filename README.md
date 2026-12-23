@@ -33,6 +33,7 @@
 | ------- |
 | [0007-reverse-integer](https://github.com/1prasadjr/LCprasadjr/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0009-palindrome-number) |
+| [0050-powx-n](https://github.com/1prasadjr/LCprasadjr/tree/master/0050-powx-n) |
 | [0189-rotate-array](https://github.com/1prasadjr/LCprasadjr/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/1prasadjr/LCprasadjr/tree/master/0204-count-primes) |
 | [0268-missing-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0268-missing-number) |
@@ -83,6 +84,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/1prasadjr/LCprasadjr/tree/master/0050-powx-n) |
 | [0509-fibonacci-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
