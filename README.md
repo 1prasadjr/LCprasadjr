@@ -18,6 +18,7 @@
 | [0268-missing-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/1prasadjr/LCprasadjr/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/1prasadjr/LCprasadjr/tree/master/0485-max-consecutive-ones) |
+| [0645-set-mismatch](https://github.com/1prasadjr/LCprasadjr/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/1prasadjr/LCprasadjr/tree/master/0704-binary-search) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/1prasadjr/LCprasadjr/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/1prasadjr/LCprasadjr/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -27,6 +28,7 @@
 | [0001-two-sum](https://github.com/1prasadjr/LCprasadjr/tree/master/0001-two-sum) |
 | [0169-majority-element](https://github.com/1prasadjr/LCprasadjr/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0268-missing-number) |
+| [0645-set-mismatch](https://github.com/1prasadjr/LCprasadjr/tree/master/0645-set-mismatch) |
 | [3941-password-strength](https://github.com/1prasadjr/LCprasadjr/tree/master/3941-password-strength) |
 ## Math
 |  |
@@ -99,12 +101,14 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0268-missing-number) |
+| [0645-set-mismatch](https://github.com/1prasadjr/LCprasadjr/tree/master/0645-set-mismatch) |
 ## Sorting
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/1prasadjr/LCprasadjr/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/1prasadjr/LCprasadjr/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0268-missing-number) |
+| [0645-set-mismatch](https://github.com/1prasadjr/LCprasadjr/tree/master/0645-set-mismatch) |
 ## Divide and Conquer
 |  |
 | ------- |
