@@ -92,6 +92,7 @@
 | ------- |
 | [0053-maximum-subarray](https://github.com/1prasadjr/LCprasadjr/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/1prasadjr/LCprasadjr/tree/master/0118-pascals-triangle) |
+| [0338-counting-bits](https://github.com/1prasadjr/LCprasadjr/tree/master/0338-counting-bits) |
 | [0509-fibonacci-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
@@ -111,6 +112,7 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0268-missing-number) |
+| [0338-counting-bits](https://github.com/1prasadjr/LCprasadjr/tree/master/0338-counting-bits) |
 | [0645-set-mismatch](https://github.com/1prasadjr/LCprasadjr/tree/master/0645-set-mismatch) |
 ## Sorting
 |  |
