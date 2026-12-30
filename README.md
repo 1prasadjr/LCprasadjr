@@ -23,6 +23,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/1prasadjr/LCprasadjr/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/1prasadjr/LCprasadjr/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/1prasadjr/LCprasadjr/tree/master/0704-binary-search) |
+| [0746-min-cost-climbing-stairs](https://github.com/1prasadjr/LCprasadjr/tree/master/0746-min-cost-climbing-stairs) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/1prasadjr/LCprasadjr/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/1prasadjr/LCprasadjr/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/1prasadjr/LCprasadjr/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -94,6 +95,7 @@
 | [0118-pascals-triangle](https://github.com/1prasadjr/LCprasadjr/tree/master/0118-pascals-triangle) |
 | [0338-counting-bits](https://github.com/1prasadjr/LCprasadjr/tree/master/0338-counting-bits) |
 | [0509-fibonacci-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/1prasadjr/LCprasadjr/tree/master/0746-min-cost-climbing-stairs) |
 ## Recursion
 |  |
 | ------- |
