@@ -21,6 +21,7 @@
 | [0213-house-robber-ii](https://github.com/1prasadjr/LCprasadjr/tree/master/0213-house-robber-ii) |
 | [0268-missing-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/1prasadjr/LCprasadjr/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0287-find-the-duplicate-number) |
 | [0485-max-consecutive-ones](https://github.com/1prasadjr/LCprasadjr/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/1prasadjr/LCprasadjr/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/1prasadjr/LCprasadjr/tree/master/0645-set-mismatch) |
@@ -62,6 +63,7 @@
 | [0125-valid-palindrome](https://github.com/1prasadjr/LCprasadjr/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/1prasadjr/LCprasadjr/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/1prasadjr/LCprasadjr/tree/master/0283-move-zeroes) |
+| [0287-find-the-duplicate-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0287-find-the-duplicate-number) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/1prasadjr/LCprasadjr/tree/master/2149-rearrange-array-elements-by-sign) |
 ## String
 |  |
@@ -113,11 +115,13 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0287-find-the-duplicate-number) |
 | [0704-binary-search](https://github.com/1prasadjr/LCprasadjr/tree/master/0704-binary-search) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0268-missing-number) |
+| [0287-find-the-duplicate-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/1prasadjr/LCprasadjr/tree/master/0338-counting-bits) |
 | [0645-set-mismatch](https://github.com/1prasadjr/LCprasadjr/tree/master/0645-set-mismatch) |
 ## Sorting
@@ -175,4 +179,12 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/1prasadjr/LCprasadjr/tree/master/0014-longest-common-prefix) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/1prasadjr/LCprasadjr/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
